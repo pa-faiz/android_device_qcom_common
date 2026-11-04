@@ -11,6 +11,7 @@ else ifeq (,$(filter 4.14 4.19, $(TARGET_KERNEL_VERSION)))
 else
 -include $(TOPDIR)vendor/qcom/opensource/audio-hal/primary-hal/configs/$(TARGET_BOARD_PLATFORM)/$(TARGET_BOARD_PLATFORM).mk
 -include $(TOPDIR)vendor/qcom/opensource/audio-hal/primary-hal/configs/$(TARGET_BOARD_PLATFORM)/audio-techpack.mk
+-include $(TOPDIR)vendor/qcom/opensource/audio-hal/primary-hal/configs/audio_vendor_product.mk
 endif
 
 # Build Qualcomm common audio overlay
