@@ -18,3 +18,8 @@ ifneq ($(TARGET_EXCLUDE_QCOM_SEPOLICY),true)
 include device/qcom/sepolicy_vndr/SEPolicy.mk
 include device/qcom/common/sepolicy/SEPolicy.mk
 endif # Exclude QCOM SEPolicy
+
+# OEM-specific SEPolicy
+ifneq ($(strip $(TARGET_DEVICE_SEPOLICY_MAKEFILE)),)
+include $(TARGET_DEVICE_SEPOLICY_MAKEFILE)
+endif
